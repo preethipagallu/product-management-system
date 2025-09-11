@@ -7,12 +7,13 @@ app.use(cors());
 app.use(express.json());
 
 let products = [
-    { id: 1, name: "Laptop", price: 50000 },
-    { id: 2, name: "Mobile", price: 20000 },
-    { id: 3, name: "Headphones", price: 2000 },
-    { id: 4, name: "Smartwatch", price: 7000 },
-    { id: 5, name: "Tablet", price: 25000 }
+    { id: 1, name: "Laptop", price: 50000, image: process.env.PUBLIC_URL + "/images/laptop.jpeg" },
+    { id: 2, name: "Mobile", price: 20000, image: process.env.PUBLIC_URL + "/images/mobile.jpeg" },
+    { id: 3, name: "Headphones", price: 2000, image: process.env.PUBLIC_URL + "/images/headphones.jpeg" },
+    { id: 4, name: "Smartwatch", price: 7000, image: process.env.PUBLIC_URL + "/images/smartwatch.jpeg" },
+    { id: 5, name: "Tablet", price: 25000, image: process.env.PUBLIC_URL + "/images/tablet.jpeg" }
 ];
+
 
 // ✅ GET products
 app.get('/api/products', (req, res) => {
